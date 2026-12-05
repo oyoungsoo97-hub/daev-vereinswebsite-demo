@@ -3,14 +3,27 @@
 import argparse
 import hashlib
 import shutil
+import ssl
 import sys
 import tempfile
 import zipfile
+from functools import lru_cache
 from html import escape
 from pathlib import Path
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 from build import CONTENT, ROOT, build_html, load, page_filename, script_json
+
+
+@lru_cache(maxsize=1)
+def download_context():
+    context = ssl.create_default_context()
+    system_bundle = Path("/etc/ssl/cert.pem")
+    if sys.platform == "darwin" and not context.get_ca_certs() and system_bundle.is_file():
+        # Standalone Python installations on macOS may not include a CA bundle.
+        context.load_verify_locations(cafile=str(system_bundle))
+    return context
 
 
 def matches(path, doc):
@@ -34,11 +47,13 @@ def cached_document(cache, doc, download):
         raise ValueError(f"{path} missing or changed. Use --download to retrieve the verified copy.")
 
     path.parent.mkdir(parents=True, exist_ok=True)
-    request = Request(doc["url"], headers={"User-Agent": "DAEV-Prototype-Offline/1"})
+    # Some original filenames mix Unicode, spaces and existing percent escapes.
+    address = quote(doc["url"], safe=":/?#[]@!$&'()*+,;=%")
+    request = Request(address, headers={"User-Agent": "DAEV-Prototype-Offline/1"})
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as temp:
         staging = Path(temp.name)
     try:
-        with urlopen(request, timeout=90) as source, staging.open("wb") as target:
+        with urlopen(request, timeout=90, context=download_context()) as source, staging.open("wb") as target:
             shutil.copyfileobj(source, target, 1024 * 1024)
         if not matches(staging, doc):
             raise ValueError(f"Download differs from the snapshot: {doc['url']}")
