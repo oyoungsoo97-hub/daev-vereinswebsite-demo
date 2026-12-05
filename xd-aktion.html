@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Interaktive Ansicht · Deutsch-Äthiopischer Verein</title>
+<style>*{box-sizing:border-box}html,body{height:100%;margin:0}body{display:flex;flex-direction:column;background:#faf7ee;color:#263e31;font:16px/1.5 system-ui,sans-serif}aside{padding:9px 16px;border-bottom:1px solid #cfcbbb}a,button{color:#263e31}button{font:inherit;background:#fff;border:1px solid #778577;padding:5px 13px;cursor:pointer}iframe{flex:1;min-height:0;width:100%;border:0}[hidden]{display:none}</style>
+</head><body><aside id="tools" hidden></aside><iframe title="Interaktive Vereinswebsite" id="site"></iframe>
+<script>
+'use strict';
+const q=new URLSearchParams(location.hash.slice(1));
+const route=q.get('p')||'/';
+const site=document.getElementById('site');
+site.addEventListener('load',()=>{
+ const doc=site.contentDocument,action=q.get('a'),param=q.get('v');
+ const tools=document.getElementById('tools');
+ if(!doc||!doc.getElementById('hauptinhalt'))return;
+ const control=(name,fn)=>{const b=document.createElement('button');b.textContent=name;b.onclick=fn;tools.append(b);tools.hidden=false;};
+ if(action==='input'){
+  const input=[...doc.querySelectorAll('input[type=search],select[data-filter]')].find(el=>el.getBoundingClientRect().width>0 && (param!=='jahr'||el.tagName==='SELECT'));
+  if(input){input.scrollIntoView({block:'center'});input.focus({preventScroll:true});}
+ }else if(action==='print'){
+  control('Seite drucken',()=>site.contentWindow.print());
+ }else if(action==='details'){
+  const d=doc.querySelectorAll('details')[Number(param)];if(d){d.open=!d.open;d.scrollIntoView({block:'start'});}
+ }else if(action==='zoom'){
+  const el=[...doc.querySelectorAll('[data-zoom],[data-image]')].find(e=>(e.dataset.zoom||e.dataset.image)===param);
+  if(el)el.click();
+ }else if(action==='url'){
+  // Open only a link already present in this rendered Vereinsseite.
+  const link=[...doc.querySelectorAll('a[href]')].find(a=>a.getAttribute('href')===param);
+  if(link&&/^(http:|tel:)/i.test(param)){const a=document.createElement('a');a.textContent='Original-Link öffnen · '+(link.innerText.trim()||param);a.href=param;a.target='_blank';a.rel='noopener noreferrer';tools.append(a);tools.hidden=false;link.scrollIntoView({block:'center'});}
+ }
+});
+site.src='index.html#'+(route.startsWith('/')?route:'/');
+</script></body></html>
