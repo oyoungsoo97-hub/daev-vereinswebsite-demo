@@ -1,0 +1,16 @@
+* text=auto
+*.html text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.svg text eol=lf
+*.woff2 binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.png binary
+*.ico binary
+/assets/media/** -text

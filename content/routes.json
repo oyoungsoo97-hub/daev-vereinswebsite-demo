@@ -1,0 +1,2050 @@
+{
+  "/": {
+    "title": "Der Verein",
+    "banner": "assets/index-d70bba7f.jpg",
+    "alt": "Der Verein",
+    "active": "Der Verein",
+    "sidebar": "verein",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/2011-2015.html": {
+    "title": "Infoblätter 2011 - 2015",
+    "banner": "assets/daev-infoblaetter-09172f30.jpg",
+    "alt": "DÄV-Infoblätter",
+    "active": "DÄV-Infoblätter",
+    "sidebar": "infoblaetter",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/Wirtschaft-und-Entwicklung.html": {
+    "title": "Themen",
+    "banner": "assets/aethiopien-links-61617bd7.jpg",
+    "alt": "Äthiopien-Links",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/aethiopien-initiativen.html": {
+    "title": "Äthiopien-Initiativen",
+    "banner": "assets/aethiopien-links-61617bd7.jpg",
+    "alt": "Äthiopien-Links",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/aethiopien-links.html": {
+    "title": "Äthiopien-Links",
+    "banner": "assets/aethiopien-links-61617bd7.jpg",
+    "alt": "Äthiopien-Links",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/aethiopien-nachrichten.html": {
+    "title": "Äthiopien Nachrichten",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/aethiopien-restaurants.html": {
+    "title": "Äthiopien-Restaurants",
+    "banner": "assets/aethiopien-links-61617bd7.jpg",
+    "alt": "Äthiopien-Links",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/andere-agenturen.html": {
+    "title": "Agenturen",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/arbeitsgruppen.html": {
+    "title": "Arbeitsgruppen",
+    "banner": "assets/index-d70bba7f.jpg",
+    "alt": "Der Verein",
+    "active": "Der Verein",
+    "sidebar": "verein",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/arbeitsgruppen/articles/aethiopien-konferenz.html": {
+    "title": "Äthiopien-Konferenz",
+    "banner": "assets/index-d70bba7f.jpg",
+    "alt": "Der Verein",
+    "active": "Der Verein",
+    "sidebar": "verein",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/arbeitsgruppen/articles/arbeitsgruppe-moringa.html": {
+    "title": "Arbeitsgruppe Moringa",
+    "banner": "assets/index-d70bba7f.jpg",
+    "alt": "Der Verein",
+    "active": "Der Verein",
+    "sidebar": "verein",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/arbeitsgruppen/articles/daev_fluechtlingsinfo.html": {
+    "title": "Arbeitsgruppe Flüchtlingshilfe",
+    "banner": "assets/index-d70bba7f.jpg",
+    "alt": "Der Verein",
+    "active": "Der Verein",
+    "sidebar": "verein",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/arbeitsgruppen/articles/ideenwettbewerb-des-daev.html": {
+    "title": "Ideenwettbewerb des DÄV",
+    "banner": "assets/index-d70bba7f.jpg",
+    "alt": "Der Verein",
+    "active": "Der Verein",
+    "sidebar": "verein",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/archiv.html": {
+    "title": "Archiv",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1.html": {
+    "title": "Artikel-1",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/agrar-investor-lutz-hartmann-im-interview.html": {
+    "title": "Agrar-Investor Lutz Hartmann im Interview",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/amanuel-grunder-%C3%A4thiopien-und-seine-jugend.html": {
+    "title": "Amanuel Grunder: Äthiopien und seine Jugend",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/aus-politik-und-zeitgeschichte-%C3%A4thiopien-rezension.html": {
+    "title": "Aus Politik und Zeitgeschichte \"Äthiopien\" - Rezension",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/bruene-die-schlacht-von-adwa.html": {
+    "title": "Brüne: Die Schlacht von Adwa",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/d%C3%A4v-d%C3%BCrre-flucht-mehr-entwicklungs-reports-reportagen.html": {
+    "title": "DÄV: Dürre , Flucht & mehr - Entwicklungs-Reports & - Reportagen",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/d%C3%A4v-gewalt-in-gonder-mehr.html": {
+    "title": "DÄV: Gewalt in Gonder & mehr",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/d%C3%A4v-gro%C3%9Fe-symbole-gro%C3%9Fe-krisen-eprdf.html": {
+    "title": "DÄV: Große Symbole - große Krisen: EPRDF",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/d%C3%A4v-gro%C3%9Fe-symbole-gro%C3%9Fe-krisen-gerd.html": {
+    "title": "DÄV: Große Symbole - große Krisen: GERD",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/d%C3%A4v-gro%C3%9Fe-symbole-gro%C3%9Fe-krisen-kirche.html": {
+    "title": "DÄV: Große Symbole - große Krisen: Kirche",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/d%C3%A4v-homegrown-reform.html": {
+    "title": "DÄV: \"Homegrown\" Reform",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/d%C3%A4v-invest-in-ethiopia.html": {
+    "title": "DÄV: Invest in Ethiopia?",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/d%C3%A4v-leitartikel-abiy-zwischen-krieg-und-frieden.html": {
+    "title": "DÄV-Leitartikel: Abiy zwischen Krieg und Frieden",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/d%C3%A4v-telecom-privatisierung.html": {
+    "title": "DÄV: Telecom-Privatisierung",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/d%C3%A4v-vorstand-kopf-mitgliederversammlung-2019.html": {
+    "title": "DÄV-Vorstand Kopf: Mitgliederversammlung 2019",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/daev-vorsitzende-priess-ueber-medemer.html": {
+    "title": "DÄV-Vorsitzende Priess über \"Medemer\"",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/dr-abiy-erh%C3%A4lt-nobelpreis-kommentare-analysen.html": {
+    "title": "Dr. Abiy erhält Nobelpreis - Kommentare & Analysen",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/dr-asserate-afrika-wohin-politik-wirtschaft-und-migration.html": {
+    "title": "Dr. Asserate: \"Afrika wohin? – Politik, Wirtschaft und Migration\"",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/gesamtmasche-hauptgesch%C3%A4ftsf%C3%BChrerin-jungbauer-interview.html": {
+    "title": "Gesamtmasche Hauptgeschäftsführerin Jungbauer Interview",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/hachalu-mord-pm-erkl%C3%A4rung-kommentar.html": {
+    "title": "Hachalu-Mord & PM-Erklärung: Kommentar",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/hachalu-mord-unruhen-artikelauswahl.html": {
+    "title": "Hachalu-Mord & Unruhen: Artikelauswahl",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/hachalu-mord-unruhen-statements.html": {
+    "title": "Hachalu-Mord & Unruhen: Statements",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/interview-andreas-wetter.html": {
+    "title": "Interview Andreas Wetter",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/interview-asserate-haile-selassie-denkmal.html": {
+    "title": "Interview Asserate Haile Selassie Denkmal",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/interview-asserate-situation-%C3%A4thiopien.html": {
+    "title": "Interview Asserate Situation Äthiopien",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/interview-asserate-situation-ethiopia.html": {
+    "title": "Interview Asserate Situation Ethiopia",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/interview-mit-der-neuen-%C3%A4thiopischen-botschafterin-mulu-solomon.html": {
+    "title": "Interview mit der neuen äthiopischen Botschafterin Mulu Solomon",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/interview-wolber-smidt.html": {
+    "title": "Interview Wolbert Smidt",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/kamsik-afrikanische-freihandelszone-%C3%A4thiopien.html": {
+    "title": "Kamsik: Afrikanische Freihandelszone Äthiopien",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/klein-miteinander-von-christen-und-muslimen.html": {
+    "title": "Klein: Miteinander von Christen und Muslimen",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/kommentar-wolbert-smith.html": {
+    "title": "Kommentar Wolbert Smith",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/linda-schraml-leitet-bayerns-afrika-b%C3%BCro-in-addis.html": {
+    "title": "Linda Schraml leitet Bayerns Afrika-Büro in Addis",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/lorz-bavarian-ethiopian-alliance-for-applied-life-sciences.html": {
+    "title": "Lorz: Bavarian-Ethiopian Alliance for Applied Life Sciences",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/nasrin-siege-lesung-asni-und-konjit.html": {
+    "title": "Nasrin Siege: Lesung \"Asni und Konjit\"",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/politische-systeme-in-%C3%A4thiopien.html": {
+    "title": "Politische Systeme in Äthiopien",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/pr%C3%A4sidentin-sahle-work-im-fokus.html": {
+    "title": "Präsidentin Sahle Work im Fokus",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/reise-reportagen-september-oktober-2019.html": {
+    "title": "Reise-Reportagen September/Oktober 2019",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/sch%C3%B6ller-sch%C3%B6nwitz-afrika-first.html": {
+    "title": "Schöller/Schönwitz: \"Afrika First!\"",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/susanne-epple-legal-pluralism-in-ethiopia.html": {
+    "title": "Susanne Epple: Legal Pluralism in Ethiopia",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/wahl-news-2021-mai-juni.html": {
+    "title": "Wahl News 2021 Mai Juni",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/wie-hat-corona-dein-leben-in-%C3%A4thiopien-ver%C3%A4ndert-stimmen.html": {
+    "title": "\"Wie hat Corona Dein Leben in Äthiopien verändert?\" -Stimmen",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/wolff-subnational-governance-a-viable-approach-to-conflict-mitigation.html": {
+    "title": "Wolff: \"Subnational governance: a viable approach to conflict mitigation?“",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/artikel-1/articles/wurzeln-des-%C3%A4thiopischen-b%C3%BCrgerkriegs.html": {
+    "title": "Wurzeln des äthiopischen Bürgerkriegs",
+    "banner": "assets/aethiopien-nachrichten-e94c15c4.jpg",
+    "alt": "Äthiopien Nachrichten",
+    "active": "Äthiopien Nachrichten",
+    "sidebar": "nachrichten",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/bildung-und-kultur.html": {
+    "title": "Kultur",
+    "banner": "assets/aethiopien-links-61617bd7.jpg",
+    "alt": "Äthiopien-Links",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/buchliste.html": {
+    "title": "Buchliste",
+    "banner": "assets/aethiopien-links-61617bd7.jpg",
+    "alt": "Äthiopien-Links",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/daev-infoblaetter.html": {
+    "title": "DÄV-Infoblätter",
+    "banner": "assets/daev-infoblaetter-09172f30.jpg",
+    "alt": "DÄV-Infoblätter",
+    "active": "DÄV-Infoblätter",
+    "sidebar": "infoblaetter",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/english.html": {
+    "title": "English",
+    "banner": "assets/english-7973f409.jpg",
+    "alt": "English",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/id-1996-2000.html": {
+    "title": "DÄV-Infoblätter 1996 - 2000",
+    "banner": "assets/daev-infoblaetter-09172f30.jpg",
+    "alt": "DÄV-Infoblätter",
+    "active": "DÄV-Infoblätter",
+    "sidebar": "infoblaetter",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/id-2001-2005.html": {
+    "title": "DÄV-Infoblätter 2001 - 2005",
+    "banner": "assets/daev-infoblaetter-09172f30.jpg",
+    "alt": "DÄV-Infoblätter",
+    "active": "DÄV-Infoblätter",
+    "sidebar": "infoblaetter",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/id-2006-2010.html": {
+    "title": "DÄV-Infoblätter 2006-2010",
+    "banner": "assets/daev-infoblaetter-09172f30.jpg",
+    "alt": "DÄV-Infoblätter",
+    "active": "DÄV-Infoblätter",
+    "sidebar": "infoblaetter",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/impressum.html": {
+    "title": "Impressum",
+    "banner": "assets/impressum-452ef5ff.jpg",
+    "alt": "Impressum",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/kontakt.html": {
+    "title": "Kontakt",
+    "banner": "assets/kontakt-c04f0c19.jpg",
+    "alt": "Kontakt",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/landeskunde.html": {
+    "title": "Landeskunde",
+    "banner": "assets/aethiopien-links-61617bd7.jpg",
+    "alt": "Äthiopien-Links",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/mitglied-werden.html": {
+    "title": "Mitglied werden",
+    "banner": "assets/index-d70bba7f.jpg",
+    "alt": "Der Verein",
+    "active": "Der Verein",
+    "sidebar": "verein",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/mitgliederbereich.html": {
+    "title": "Mitgliederbereich",
+    "banner": null,
+    "alt": "Mitgliederbereich",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-archiv.html": {
+    "title": "Nachrichten-Archiv",
+    "banner": "assets/nachrichten-archiv-782c7065.jpg",
+    "alt": "Nachrichten-Archiv",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser.html": {
+    "title": "Nachrichten-Leser",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-dezember-2016.html": {
+    "title": "Meldungen von Dezember 2016",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-april-2018.html": {
+    "title": "MELDUNGEN VOM APRIL 2018",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-august.html": {
+    "title": "MELDUNGEN VOM AUGUST 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-dezember-2017.html": {
+    "title": "MELDUNGEN VOM DEZEMBER 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-februar-2018.html": {
+    "title": "MELDUNGEN VOM FEBRUAR 2018",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-januar-2018.html": {
+    "title": "MELDUNGEN VOM JANUAR 2018",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-juli-2017.html": {
+    "title": "MELDUNGEN VOM JULI 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-juli-2018.html": {
+    "title": "MELDUNGEN VOM JULI 2018",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-juni-2018.html": {
+    "title": "MELDUNGEN VOM JUNI 2018",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-maerz-2018.html": {
+    "title": "MELDUNGEN VOM MÄRZ 2018",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-mai-2018.html": {
+    "title": "MELDUNGEN VOM MAI 2018",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-november-2017-199.html": {
+    "title": "MELDUNGEN VOM NOVEMBER 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-oktober.html": {
+    "title": "MELDUNGEN VOM OKTOBER 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-vom-september-2017.html": {
+    "title": "MELDUNGEN VOM September 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-april-2017-189.html": {
+    "title": "MELDUNGEN VON APRIL 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-august-2016.html": {
+    "title": "Meldungen von August 2016",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-februar-2017.html": {
+    "title": "MELDUNGEN VON FEBRUAR 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-januar-2017.html": {
+    "title": "Meldungen von Januar 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-juli-2016.html": {
+    "title": "Meldungen von Juli 2016",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-juni-2016.html": {
+    "title": "Meldungen von Juni 2016",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-juni-2017.html": {
+    "title": "MELDUNGEN von JUNI 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-maerz-2017.html": {
+    "title": "MELDUNGEN VON MÄRZ 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-mai-2017.html": {
+    "title": "MELDUNGEN von MAI 2017",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-november-2016.html": {
+    "title": "Meldungen von November 2016",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-oktober-2016.html": {
+    "title": "Meldungen von Oktober 2016",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/meldungen-von-september-2016.html": {
+    "title": "Meldungen von September 2016",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/news-july-2-2014.html": {
+    "title": "News July (2) 2014",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/news-june-july-2014.html": {
+    "title": "News June / July 2014",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-36.html": {
+    "title": "Seven Days Update, Vol. 18 No. 36",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-38.html": {
+    "title": "Seven Days Update, Vol. 18 No. 38",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-40.html": {
+    "title": "Seven Days Update, Vol. 18 No. 40",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-41.html": {
+    "title": "Seven Days Update, Vol. 18 No. 41",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-43.html": {
+    "title": "Seven Days Update, Vol. 18 No. 43",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-46.html": {
+    "title": "Seven Days Update, Vol. 18 No. 46",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-47.html": {
+    "title": "Seven Days Update, Vol. 18 No. 47",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-48.html": {
+    "title": "Seven Days Update, Vol. 18 No. 48",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-49.html": {
+    "title": "Seven Days Update, Vol. 18 No. 49",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-50.html": {
+    "title": "Seven Days Update, Vol. 18 No. 50",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-51.html": {
+    "title": "Seven Days Update, Vol. 18 No. 51",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-18-no-52.html": {
+    "title": "Seven Days Update, Vol. 18 No. 52",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-1.html": {
+    "title": "Seven Days Update, Vol. 19 No. 1",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-11.html": {
+    "title": "Seven Days Update, Vol. 19 No. 11",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-12.html": {
+    "title": "Seven Days Update, Vol. 19 No. 12",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-13.html": {
+    "title": "Seven Days Update, Vol. 19 No. 13",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-14.html": {
+    "title": "Seven Days Update, Vol. 19 No. 14",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-2.html": {
+    "title": "Seven Days Update, Vol. 19 No. 2",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-20.html": {
+    "title": "Seven Days Update, Vol. 19 No. 20",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-21.html": {
+    "title": "Seven Days Update, Vol. 19 No. 21",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-24.html": {
+    "title": "Seven Days Update, Vol. 19 No. 24",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-25.html": {
+    "title": "Seven Days Update, Vol. 19 No. 25",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-26.html": {
+    "title": "Seven Days Update, Vol. 19 No. 26",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-27.html": {
+    "title": "Seven Days Update, Vol. 19 No. 27",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-28.html": {
+    "title": "Seven Days Update, Vol. 19 No. 28",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-29.html": {
+    "title": "Seven Days Update, Vol. 19 No. 29",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-3.html": {
+    "title": "Seven Days Update, Vol. 19 No. 3",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-30.html": {
+    "title": "Seven Days Update, Vol. 19 No. 30",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-31.html": {
+    "title": "Seven Days Update, Vol. 19 No. 31",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-32.html": {
+    "title": "Seven Days Update, Vol. 19 No. 32",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-33.html": {
+    "title": "Seven Days Update, Vol. 19 No. 33",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-34.html": {
+    "title": "Seven Days Update, Vol. 19 No. 34",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-35.html": {
+    "title": "Seven Days Update, Vol. 19 No. 35",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-37.html": {
+    "title": "Seven Days Update, Vol. 19 No. 37",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-38.html": {
+    "title": "Seven Days Update, Vol. 19 No. 38",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-39.html": {
+    "title": "Seven Days Update, Vol. 19 No. 39",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-4.html": {
+    "title": "Seven Days Update, Vol. 19 No. 4",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-40.html": {
+    "title": "Seven Days Update, Vol. 19 No. 40",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-41.html": {
+    "title": "Seven Days Update, Vol. 19 No. 41",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-43.html": {
+    "title": "Seven Days Update, Vol. 19 No. 43",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-44.html": {
+    "title": "Seven Days Update, Vol. 19 No. 44",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-45.html": {
+    "title": "Seven Days Update, Vol. 19 No. 45",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-46.html": {
+    "title": "Seven Days Update, Vol. 19 No. 46",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-47.html": {
+    "title": "Seven Days Update, Vol. 19 No. 47",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-48.html": {
+    "title": "Seven Days Update, Vol. 19 No. 48",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-49.html": {
+    "title": "Seven Days Update, Vol. 19 No. 49",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-5.html": {
+    "title": "Seven Days Update, Vol. 19 No. 5",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-50.html": {
+    "title": "Seven Days Update, Vol. 19 No. 50",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-51.html": {
+    "title": "Seven Days Update Vol. 19 No. 51",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-52.html": {
+    "title": "Seven Days Update, Vol. 19 No. 52",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-6.html": {
+    "title": "Seven Days Update, Vol. 19 No. 6",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-7.html": {
+    "title": "Seven Days Update, Vol. 19 No. 7",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-8-23042012-1244.html": {
+    "title": "Seven Days, Vol. 19 No. 8",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-19-no-9.html": {
+    "title": "Seven Days Update, Vol. 19 No. 9",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-1.html": {
+    "title": "Seven Days Update, Vol. 20 No. 1",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-10.html": {
+    "title": "Seven Days Update, Vol. 20 No. 10",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-11.html": {
+    "title": "Seven Days Update, Vol. 20 No. 11",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-13.html": {
+    "title": "Seven Days Update, Vol. 20 No. 13",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-14.html": {
+    "title": "Seven Days Update, Vol. 20 No. 14",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-15.html": {
+    "title": "Seven Days Update, Vol. 20 No. 15",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-16.html": {
+    "title": "Seven Days Update, Vol. 20 No. 16",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-17.html": {
+    "title": "Seven Days Update, Vol. 20 No. 17",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-19.html": {
+    "title": "Seven Days Update, Vol. 20 No. 19",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-2.html": {
+    "title": "Seven Days Update, Vol. 20 No. 2",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-21.html": {
+    "title": "Seven Days Update, Vol. 20 No. 21",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-22.html": {
+    "title": "Seven Days Update, Vol. 20 No. 22",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-23.html": {
+    "title": "Seven Days Update, Vol. 20 No. 23",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-24.html": {
+    "title": "Seven Days Update, Vol. 20 No. 24",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-25.html": {
+    "title": "Seven Days Update, Vol. 20 No. 25",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-26.html": {
+    "title": "Seven Days Update, Vol. 20 No. 26",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-27.html": {
+    "title": "Seven Days Update, Vol. 20 No. 27",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-28.html": {
+    "title": "Seven Days Update, Vol. 20 No. 28",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-3.html": {
+    "title": "Seven Days Update, Vol. 20 No. 3",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-30.html": {
+    "title": "Seven Days Update, Vol. 20 No. 30",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-31.html": {
+    "title": "Seven Days Update, Vol. 20 No. 31",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-32.html": {
+    "title": "Seven Days Update, Vol. 20 No. 32",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-33.html": {
+    "title": "Seven Days Update, Vol. 20 No. 33",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-34.html": {
+    "title": "Seven Days Update, Vol. 20 No. 34",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-35.html": {
+    "title": "Seven Days Update, Vol. 20 No. 35",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-36.html": {
+    "title": "Seven Days Update, Vol. 20 No. 36",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-37.html": {
+    "title": "Seven Days Update, Vol. 20 No. 37",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-38.html": {
+    "title": "Seven Days Update, Vol. 20 No. 38",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-4.html": {
+    "title": "Seven Days Update, Vol. 20 No. 4",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-40.html": {
+    "title": "Seven Days Update, Vol. 20 No. 40",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-42.html": {
+    "title": "Seven Days Update, Vol. 20 No. 42",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-43.html": {
+    "title": "Seven Days Update, Vol. 20 No. 43",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-44.html": {
+    "title": "Seven Days Update, Vol. 20 No. 44",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-45.html": {
+    "title": "Seven Days Update, Vol. 20 No. 45",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-46.html": {
+    "title": "Seven Days Update, Vol. 20 No. 46",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-47.html": {
+    "title": "Seven Days Update, Vol. 20 No. 47",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-48.html": {
+    "title": "Seven Days Update, Vol. 20 No. 48",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-49.html": {
+    "title": "Seven Days Update, Vol. 20 No. 49",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-50.html": {
+    "title": "Seven Days Update, Vol. 20 No. 50",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-51.html": {
+    "title": "Seven Days Update, Vol. 20 No. 51",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-52.html": {
+    "title": "Seven Days Update, Vol. 20 No. 52",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-6.html": {
+    "title": "Seven Days Update, Vol. 20 No. 6",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-7.html": {
+    "title": "Seven Days Update, Vol. 20 No. 7",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-8.html": {
+    "title": "Seven Days Update, Vol. 20 No. 8",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-20-no-9.html": {
+    "title": "Seven Days Update, Vol. 20 No. 9",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-1.html": {
+    "title": "Seven Days Update, Vol. 21 No. 1",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-15.html": {
+    "title": "Seven Days Update, Vol. 21 No. 15",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-19.html": {
+    "title": "Seven Days Update, Vol. 21 No. 19",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-2.html": {
+    "title": "Seven Days Update, Vol. 21 No. 2",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-20.html": {
+    "title": "Seven Days Update, Vol. 21 No. 20",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-21.html": {
+    "title": "Seven Days Update, Vol. 21 No. 21",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-22.html": {
+    "title": "Seven Days Update, Vol. 21 No. 22",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-23.html": {
+    "title": "Seven Days Update, Vol. 21 No. 23",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-24.html": {
+    "title": "Seven Days Update, Vol. 21 No. 24",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-25.html": {
+    "title": "Seven Days Update, Vol. 21 No. 25",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-26.html": {
+    "title": "Seven Days Update, Vol. 21 No. 26",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-27.html": {
+    "title": "Seven Days Update, Vol. 21 No. 27",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-28.html": {
+    "title": "Seven Days Update, Vol. 21 No. 28",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-29.html": {
+    "title": "Seven Days Update, Vol. 21 No. 29",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-30.html": {
+    "title": "Seven Days Update, Vol. 21 No. 30",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-31.html": {
+    "title": "Seven Days Update, Vol. 21 No. 31",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-32.html": {
+    "title": "Seven Days Update, Vol. 21 No. 32",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-33.html": {
+    "title": "Seven Days Update, Vol. 21 No. 33",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-34.html": {
+    "title": "Seven Days Update, Vol. 21 No. 34",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-36.html": {
+    "title": "Seven Days Update, Vol. 21 No. 36",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-37.html": {
+    "title": "Seven Days Update, Vol. 21 No. 37",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-38.html": {
+    "title": "Seven Days Update, Vol. 21 No. 38",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-4.html": {
+    "title": "Seven Days Update, Vol. 21 No. 4",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-41.html": {
+    "title": "Seven Days Update, Vol. 21 No. 41",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-42.html": {
+    "title": "Seven Days Update, Vol. 21 No. 42",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-43.html": {
+    "title": "Seven Days Update, Vol. 21 No. 43",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-44.html": {
+    "title": "Seven Days Update, Vol. 21 No. 44",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-45.html": {
+    "title": "Seven Days Update, Vol. 21 No. 45",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-46.html": {
+    "title": "Seven Days Update, Vol. 21 No. 46",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-47.html": {
+    "title": "Seven Days Update, Vol. 21 No. 47",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-48.html": {
+    "title": "Seven Days Update, Vol. 21 No. 48",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-49.html": {
+    "title": "Seven Days Update, Vol. 21 No. 49",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-5.html": {
+    "title": "Seven Days Update, Vol. 21 No. 5",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-50.html": {
+    "title": "Seven Days Update, Vol. 21 No. 50",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-51.html": {
+    "title": "Seven Days Update, Vol. 21 No. 51",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-6.html": {
+    "title": "Seven Days Update, Vol. 21 No. 6",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-8.html": {
+    "title": "Seven Days Update, Vol. 21 No. 8",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-21-no-9.html": {
+    "title": "Seven Days Update, Vol. 21 No. 9",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-22-no-52.html": {
+    "title": "Seven Days Update, Vol. 22 No. 52",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-22-no-53.html": {
+    "title": "Seven Days Update, Vol. 22 No. 53",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-22-no-54.html": {
+    "title": "Seven Days Update, Vol. 22 No. 54",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-22-no-55.html": {
+    "title": "Seven Days Update, Vol. 22 No. 55",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-22-no-56.html": {
+    "title": "Seven Days Update, Vol. 22 No. 56",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-22-no-57.html": {
+    "title": "Seven Days Update, Vol. 22 No. 57",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-update-vol-22-no-58.html": {
+    "title": "Seven Days Update, Vol. 22 No. 58",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-vol-19-no-10.html": {
+    "title": "Seven Days, Vol. 19 No. 10",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-vol-19-no-16.html": {
+    "title": "Seven Days, Vol. 19 No. 16",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-vol-19-no-18.html": {
+    "title": "Seven Days, Vol. 19 No. 18",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/seven-days-vol-19-no-23.html": {
+    "title": "Seven Days, Vol. 19 No. 23",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/topix.net-ethiopia-may-11-2015.html": {
+    "title": "topix.net Ethiopia May 11 2015",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/topix.net-ethiopia-may-18-2015.html": {
+    "title": "topix.net Ethiopia May 18 2015",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/topix.net-ethiopia-may-25-2015.html": {
+    "title": "topix.net Ethiopia May 25 2015",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/nachrichten-leser/topixnet-ethiopia-may-4-2015.html": {
+    "title": "topix.net Ethiopia May 4 2015",
+    "banner": "assets/nachrichten-leser-a7c85826.jpg",
+    "alt": "Nachrichten-Leser",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/organisationen.html": {
+    "title": "Organisationen",
+    "banner": "assets/aethiopien-links-61617bd7.jpg",
+    "alt": "Äthiopien-Links",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/satzung.html": {
+    "title": "Satzung",
+    "banner": "assets/index-d70bba7f.jpg",
+    "alt": "Der Verein",
+    "active": "Der Verein",
+    "sidebar": "verein",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/seminare.html": {
+    "title": "Seminare",
+    "banner": "assets/index-d70bba7f.jpg",
+    "alt": "Der Verein",
+    "active": "Der Verein",
+    "sidebar": "verein",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/suchen.html": {
+    "title": "Suche",
+    "banner": "assets/suchen-70dba581.jpg",
+    "alt": "Suche",
+    "active": "",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  },
+  "/termine.html": {
+    "title": "Termine",
+    "banner": "assets/termine-568a9053.jpg",
+    "alt": "Termine",
+    "active": "Termine",
+    "sidebar": "aethiopien-links",
+    "flag": "assets/flagge-99ad51fd.jpg"
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "nav": [
+    {
+      "label": "Inhalt",
+      "items": [
+        {
+          "label": "Der Verein",
+          "href": "#/",
+          "children": [
+            {
+              "label": "Arbeitsgruppen",
+              "href": "#/arbeitsgruppen.html",
+              "children": []
+            },
+            {
+              "label": "Seminare",
+              "href": "#/seminare.html",
+              "children": []
+            },
+            {
+              "label": "Mitglied werden",
+              "href": "#/mitglied-werden.html",
+              "children": []
+            }
+          ]
+        },
+        {
+          "label": "Termine",
+          "href": "#/termine.html",
+          "children": []
+        },
+        {
+          "label": "DÄV-Infoblätter",
+          "href": "#/daev-infoblaetter.html",
+          "children": [
+            {
+              "label": "2011 - 2015",
+              "href": "#/2011-2015.html",
+              "children": []
+            },
+            {
+              "label": "2006 - 2010",
+              "href": "#/id-2006-2010.html",
+              "children": []
+            },
+            {
+              "label": "2001 - 2005",
+              "href": "#/id-2001-2005.html",
+              "children": []
+            },
+            {
+              "label": "1996 - 2000",
+              "href": "#/id-1996-2000.html",
+              "children": []
+            }
+          ]
+        },
+        {
+          "label": "Äthiopien Nachrichten",
+          "href": "#/aethiopien-nachrichten.html",
+          "children": [
+            {
+              "label": "Archiv",
+              "href": "#/archiv.html",
+              "children": []
+            },
+            {
+              "label": "Agenturen",
+              "href": "#/andere-agenturen.html",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Äthiopien-Links",
+      "items": [
+        {
+          "label": "Landeskunde",
+          "href": "#/landeskunde.html",
+          "children": []
+        },
+        {
+          "label": "Organisationen",
+          "href": "#/organisationen.html",
+          "children": []
+        },
+        {
+          "label": "Bildung und Kultur",
+          "href": "#/bildung-und-kultur.html",
+          "children": []
+        },
+        {
+          "label": "Wirtschaft und Entwicklung",
+          "href": "#/Wirtschaft-und-Entwicklung.html",
+          "children": []
+        },
+        {
+          "label": "Äthiopien-Initiativen",
+          "href": "#/aethiopien-initiativen.html",
+          "children": []
+        },
+        {
+          "label": "Äthiopien-Restaurants",
+          "href": "#/aethiopien-restaurants.html",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Service",
+      "items": [
+        {
+          "label": "Kontakt",
+          "href": "#/kontakt.html",
+          "children": []
+        },
+        {
+          "label": "Impressum&Datenschutz",
+          "href": "#/impressum.html",
+          "children": []
+        },
+        {
+          "label": "Suchen",
+          "href": "#/suchen.html",
+          "children": []
+        },
+        {
+          "label": "English",
+          "href": "#/english.html",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "sidebars": {
+    "verein": [
+      {
+        "label": "Der Verein",
+        "items": [
+          {
+            "label": "Arbeitsgruppen",
+            "href": "#/arbeitsgruppen.html",
+            "children": []
+          },
+          {
+            "label": "Seminare",
+            "href": "#/seminare.html",
+            "children": []
+          },
+          {
+            "label": "Mitglied werden",
+            "href": "#/mitglied-werden.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Äthiopien-Links",
+        "items": [
+          {
+            "label": "Landeskunde",
+            "href": "#/landeskunde.html",
+            "children": []
+          },
+          {
+            "label": "Organisationen",
+            "href": "#/organisationen.html",
+            "children": []
+          },
+          {
+            "label": "Bildung und Kultur",
+            "href": "#/bildung-und-kultur.html",
+            "children": []
+          },
+          {
+            "label": "Wirtschaft und Entwicklung",
+            "href": "#/Wirtschaft-und-Entwicklung.html",
+            "children": []
+          },
+          {
+            "label": "Äthiopien-Initiativen",
+            "href": "#/aethiopien-initiativen.html",
+            "children": []
+          },
+          {
+            "label": "Äthiopien-Restaurants",
+            "href": "#/aethiopien-restaurants.html",
+            "children": []
+          }
+        ]
+      }
+    ],
+    "infoblaetter": [
+      {
+        "label": "DÄV-Infoblätter",
+        "items": [
+          {
+            "label": "2011 - 2015",
+            "href": "#/2011-2015.html",
+            "children": []
+          },
+          {
+            "label": "2006 - 2010",
+            "href": "#/id-2006-2010.html",
+            "children": []
+          },
+          {
+            "label": "2001 - 2005",
+            "href": "#/id-2001-2005.html",
+            "children": []
+          },
+          {
+            "label": "1996 - 2000",
+            "href": "#/id-1996-2000.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Äthiopien-Links",
+        "items": [
+          {
+            "label": "Landeskunde",
+            "href": "#/landeskunde.html",
+            "children": []
+          },
+          {
+            "label": "Organisationen",
+            "href": "#/organisationen.html",
+            "children": []
+          },
+          {
+            "label": "Bildung und Kultur",
+            "href": "#/bildung-und-kultur.html",
+            "children": []
+          },
+          {
+            "label": "Wirtschaft und Entwicklung",
+            "href": "#/Wirtschaft-und-Entwicklung.html",
+            "children": []
+          },
+          {
+            "label": "Äthiopien-Initiativen",
+            "href": "#/aethiopien-initiativen.html",
+            "children": []
+          },
+          {
+            "label": "Äthiopien-Restaurants",
+            "href": "#/aethiopien-restaurants.html",
+            "children": []
+          }
+        ]
+      }
+    ],
+    "aethiopien-links": [
+      {
+        "label": "Äthiopien-Links",
+        "items": [
+          {
+            "label": "Landeskunde",
+            "href": "#/landeskunde.html",
+            "children": []
+          },
+          {
+            "label": "Organisationen",
+            "href": "#/organisationen.html",
+            "children": []
+          },
+          {
+            "label": "Bildung und Kultur",
+            "href": "#/bildung-und-kultur.html",
+            "children": []
+          },
+          {
+            "label": "Wirtschaft und Entwicklung",
+            "href": "#/Wirtschaft-und-Entwicklung.html",
+            "children": []
+          },
+          {
+            "label": "Äthiopien-Initiativen",
+            "href": "#/aethiopien-initiativen.html",
+            "children": []
+          },
+          {
+            "label": "Äthiopien-Restaurants",
+            "href": "#/aethiopien-restaurants.html",
+            "children": []
+          }
+        ]
+      }
+    ],
+    "nachrichten": [
+      {
+        "label": "Äthiopien Nachrichten",
+        "items": [
+          {
+            "label": "Archiv",
+            "href": "#/archiv.html",
+            "children": []
+          },
+          {
+            "label": "Agenturen",
+            "href": "#/andere-agenturen.html",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "Äthiopien-Links",
+        "items": [
+          {
+            "label": "Landeskunde",
+            "href": "#/landeskunde.html",
+            "children": []
+          },
+          {
+            "label": "Organisationen",
+            "href": "#/organisationen.html",
+            "children": []
+          },
+          {
+            "label": "Bildung und Kultur",
+            "href": "#/bildung-und-kultur.html",
+            "children": []
+          },
+          {
+            "label": "Wirtschaft und Entwicklung",
+            "href": "#/Wirtschaft-und-Entwicklung.html",
+            "children": []
+          },
+          {
+            "label": "Äthiopien-Initiativen",
+            "href": "#/aethiopien-initiativen.html",
+            "children": []
+          },
+          {
+            "label": "Äthiopien-Restaurants",
+            "href": "#/aethiopien-restaurants.html",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "logo": "assets/header_txt-08e9db1f.png",
+  "favicon": "assets/favicon-32x32-6ad77238.png"
+}
